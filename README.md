@@ -218,7 +218,7 @@ BabyGuard-AI/
 │   └── object_tracking.py          # Euclidean Centroid Tracker
 ├── .gitignore
 ├── main.py                         # Pipeline initialization, frame processing & CLI
-├── packages.txt                    # Linux system libs (libegl1, libgl1, libglib2.0-0) for cloud deploy
+├── packages.txt                    # Linux OpenGL/GLES & GLib libs for cloud deploy
 ├── README.md
 └── requirements.txt                # Python dependencies
 ```
@@ -262,7 +262,7 @@ python main.py --video path/to/video.mp4
    ```text
    dashboard/app.py
    ```
-4. `requirements.txt` and `packages.txt` (`libegl1`, `libgl1`, `libglib2.0-0`) are configured automatically for headless Linux containers.
+4. `requirements.txt` and `packages.txt` (`libegl1`, `libgl1`, `libgles2`, `libglx0`, `libopengl0`, `libglib2.0-0`) are configured automatically for headless Linux containers.
 
 ---
 

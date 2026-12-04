@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS / IDE metadata
+.DS_Store
+.vscode/
+.idea/
+
+# Local test outputs & temporary files
+result.jpg
+*.mp3
+*.log
+.env
